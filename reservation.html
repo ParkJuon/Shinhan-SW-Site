@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>시설 예약 | 신한대학교</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="reservation">
+  <header id="site-header"></header>
+
+  <div class="page-grid">
+    <aside class="side-menu">
+      <h2>공간예약</h2>
+      <button id="show-calendar" class="active">신청하기</button>
+      <button id="show-bookings">나의 신청 목록</button>
+    </aside>
+
+    <main class="main-panel">
+      <section id="calendar-view">
+        <h1>시설 예약 신청</h1>
+
+        <div class="tabs" id="room-tabs" aria-label="공간 종류">
+          <button data-room="회의실" class="active">회의실 예약</button>
+          <button data-room="강의실">강의실 예약</button>
+          <button data-room="프로젝트실">프로젝트실 예약</button>
+        </div>
+
+        <label class="campus-label">
+          캠퍼스
+          <select id="campus">
+            <option>전체</option>
+            <option>의정부</option>
+            <option>동두천</option>
+          </select>
+        </label>
+
+        <div class="month-heading">
+          <button id="prev-month" aria-label="이전 달">◀</button>
+          <h2 id="month-title"></h2>
+          <button id="next-month" aria-label="다음 달">▶</button>
+        </div>
+
+        <div class="legend">
+          <span>🔵 신청 가능</span>
+          <span>🟣 나의 예약</span>
+        </div>
+
+        <div class="calendar">
+          <div class="weekdays">
+            <span>일</span><span>월</span><span>화</span><span>수</span>
+            <span>목</span><span>금</span><span>토</span>
+          </div>
+          <div id="calendar-days" class="calendar-days"></div>
+        </div>
+
+        <form id="booking-form" class="booking-form" hidden>
+          <h2 id="booking-title"></h2>
+          <label>공간 선택
+            <select id="booking-room" required></select>
+          </label>
+          <label>이용 시간
+            <select id="booking-time" required></select>
+          </label>
+          <button class="primary" type="submit">예약 신청</button>
+          <p id="booking-message" class="feedback" role="status"></p>
+        </form>
+      </section>
+
+      <section id="my-bookings-view" hidden>
+        <h1>나의 신청 목록</h1>
+        <div id="my-bookings"></div>
+      </section>
+    </main>
+
+    <aside class="right-panel" id="right-panel"></aside>
+  </div>
+</body>
+</html>
