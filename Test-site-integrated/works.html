@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>작품 소개 | 신한대학교</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="works-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="works">
+  <header id="site-header"></header>
+
+  <div class="page-grid">
+    <aside class="side-menu" aria-label="작품 분류">
+      <h2>작품 소개</h2>
+      <div id="categories">
+        <button type="button" data-category="전체" class="active">전체 보기</button>
+        <button type="button" data-category="캡스톤 프로젝트">캡스톤 프로젝트</button>
+        <button type="button" data-category="마이크로스톤">마이크로스톤</button>
+        <button type="button" data-category="대외 활동">대외 활동</button>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <h1>작품 소개</h1>
+
+      <form id="search-form" class="toolbar">
+        <input id="keyword" type="search" placeholder="작품명이나 설명을 검색하세요."
+               aria-label="작품 검색어">
+        <button class="primary" type="submit">검색</button>
+      </form>
+
+      <p id="created-message" class="created-message" role="status" hidden></p>
+      <div class="list-heading">
+        <p id="work-count" aria-live="polite"></p>
+        <div class="actions">
+          <select id="work-sort" aria-label="작품 정렬">
+            <option value="latest">최신순</option>
+            <option value="popular">인기순</option>
+            <option value="closing">종료일 임박순</option>
+          </select>
+          <a class="primary" href="write.html">글쓰기</a>
+        </div>
+      </div>
+
+      <div id="work-list" class="card-grid"></div>
+      <p id="empty-works" hidden>검색 결과가 없습니다.</p>
+    </main>
+
+    <aside class="right-panel" id="right-panel"></aside>
+  </div>
+</body>
+</html>

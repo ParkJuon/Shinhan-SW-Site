@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>로그인 | 신한대학교</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="login">
+  <header id="site-header"></header>
+
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <h1>로그인</h1>
+      <p class="muted">가입할 때 등록한 시연용 계정으로 로그인해 주세요.</p>
+
+      <form id="login-form" class="stack-form">
+        <label>아이디(학번)
+          <input id="login-id" required autocomplete="username"
+                 placeholder="시연용 학번 입력">
+        </label>
+
+        <label>비밀번호
+          <input id="login-password" type="password" required
+                 autocomplete="current-password" placeholder="비밀번호 입력">
+        </label>
+
+        <p id="login-message" class="feedback" role="status"></p>
+        <button class="primary" type="submit">로그인</button>
+      </form>
+
+      <p class="auth-bottom">
+        계정이 없으신가요? <a href="signup.html">회원가입</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>

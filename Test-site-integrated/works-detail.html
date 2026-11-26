@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="신한대학교 소프트웨어융합학과 작품 상세 소개 페이지" />
+  <title>작품 상세 | 신한대학교</title>
+  <link rel="stylesheet" href="./works-detail.css" />
+  <script src="./works-data.js" defer></script>
+  <script src="./works-detail.js" defer></script>
+</head>
+<body>
+  <!-- 기존 사이트의 상단 메뉴와 동일한 실제 페이지 연결 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./index.html" aria-label="신한대학교 홈">
+        <strong>신한대학교</strong><span class="brand-divider" aria-hidden="true"></span><span class="brand-department">소프트웨어융합학과</span>
+      </a>
+      <nav class="header-nav" aria-label="주 메뉴">
+        <a class="nav-current" href="./works.html" aria-current="page">작품 소개</a>
+        <a href="./reservation.html">시설 예약</a>
+        <a href="./notice.html">공지사항</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-shell">
+    <aside class="left-sidebar" aria-label="작품 분류 메뉴">
+      <div class="sidebar-label">작품 소개</div>
+      <nav class="category-menu" aria-label="작품 분류">
+        <a class="category-current" href="./works.html">전체 보기</a>
+        <a href="./works.html?category=캡스톤%20프로젝트">캡스톤 프로젝트</a>
+        <a href="./works.html?category=마이크로스톤">마이크로스톤</a>
+        <a href="./works.html?category=대외%20활동">대외 활동</a>
+      </nav>
+    </aside>
+
+    <main id="main-content" class="main-content">
+      <div class="page-heading">
+        <div>
+          <p class="breadcrumb"><span>작품 소개</span><span aria-hidden="true">›</span><span id="breadcrumb-category">캡스톤 프로젝트</span><span aria-hidden="true">›</span><span class="breadcrumb-last">작품 상세</span></p>
+          <h1>작품 상세</h1>
+        </div>
+        <!-- 이 버튼은 같은 폴더의 works.html로 돌아갑니다. -->
+        <a class="outline-button list-button" href="./works.html"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m13.5 5-7 7 7 7M7 12h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> 목록으로</a>
+      </div>
+      <div class="heading-rule"></div>
+
+      <div class="detail-not-found" id="detail-not-found" hidden><strong>게시물을 찾을 수 없습니다.</strong><p>게시물이 삭제되었거나 현재 브라우저에 저장되어 있지 않습니다.</p><a href="./works.html" class="primary-button">작품 목록으로 이동</a></div>
+      <article class="project-detail" aria-labelledby="project-title">
+        <div class="project-top">
+          <div class="tag-row"><span class="tag tag-purple" id="project-kind">작품</span><span class="tag tag-blue" id="project-category">캡스톤 프로젝트</span></div>
+          <h2 id="project-title">교내 공간예약 웹사이트</h2>
+          <p id="project-subtitle" class="project-subtitle">날짜와 시간으로 교내 공간을 예약하는 사이트</p>
+          <div class="meta-line">
+            <div><span class="meta-label">작성자</span><span id="project-author">소프트웨어융합학과</span></div>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <div><span class="meta-label">구분</span><span id="project-type">웹사이트</span></div>
+          </div>
+        </div>
+
+        <section class="media-block" aria-label="작품 사진">
+          <div class="main-image-frame">
+            <img id="main-project-image" src="./assets/sample-reservation-1.svg" alt="교내 공간예약 웹사이트 예시 디자인 미리보기" />
+            <span class="sample-chip" id="sample-chip" hidden>예시 이미지</span>
+            <div class="no-image" id="no-image" hidden>등록된 작품 이미지가 없습니다.</div>
+            <button class="zoom-button" type="button" id="open-image" aria-label="이미지 크게 보기" title="크게 보기"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="image-underbar"><div><strong>작품 이미지</strong><span id="image-caption">메인 화면 구성 예시</span></div><span class="image-count" id="image-count">01 / 03</span></div>
+          <div class="thumbnail-grid" id="thumbnail-grid" aria-label="이미지 선택"></div>
+          <p class="sample-note" id="sample-note" hidden>이 이미지는 화면 구성 확인을 위한 예시 이미지입니다.</p>
+        </section>
+
+        <nav class="section-nav" aria-label="상세 내용 바로가기">
+          <a href="#overview">작품 개요</a><a href="#features">주요 기능</a><a href="#video-section">소개 영상</a><a href="#project-info">제작 정보</a>
+        </nav>
+
+        <section class="content-section" id="overview">
+          <div class="section-title"><span class="section-marker"></span><h3>작품 개요</h3></div>
+          <p id="project-description" class="description-text">날짜와 시간으로 교내 공간을 예약하는 사이트입니다. 과제 시연을 위한 예시 게시물입니다.</p>
+          <div class="description-highlight">
+            <div class="highlight-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a7 7 0 0 0-4 12.75V19h8v-3.25A7 7 0 0 0 12 3ZM9 22h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <p id="project-purpose"></p>
+          </div>
+        </section>
+
+        <section class="content-section" id="features">
+          <div class="section-title"><span class="section-marker"></span><h3>주요 기능</h3></div>
+          <div class="feature-grid" id="feature-grid"></div>
+        </section>
+
+        <section class="content-section" id="video-section">
+          <div class="section-title"><span class="section-marker"></span><h3>작품 소개 영상</h3></div>
+          <div class="video-shell">
+            <video id="project-video" controls playsinline preload="metadata" hidden>브라우저가 동영상 재생을 지원하지 않습니다.</video>
+            <iframe id="project-video-embed" title="작품 소개 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
+            <div class="video-placeholder" id="video-placeholder">
+              <div class="video-graphic" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><rect x="7" y="14" width="66" height="52" rx="11" stroke="currentColor" stroke-width="2"/><path d="m34 29 18 11-18 11V29Z" fill="currentColor"/></svg></div>
+              <strong>작품 소개 영상 영역</strong><p>영상 파일 또는 주소를 등록하면 이곳에 재생됩니다.</p>
+              <small>MP4 · WebM 지원 / 16:9 비율</small>
+            </div>
+          </div>
+          <p class="section-footnote">MP4, WebM, YouTube 영상 링크를 지원합니다.</p>
+        </section>
+
+        <section class="content-section" id="project-info">
+          <div class="section-title"><span class="section-marker"></span><h3>제작 정보</h3></div>
+          <dl class="info-grid" id="info-grid"></dl>
+          <div class="technology-row"><span class="technology-heading">사용 기술</span><div id="technology-tags" class="technology-tags"></div></div>
+        </section>
+      </article>
+
+      <div class="bottom-actions"><a class="primary-button" href="./works.html">작품 목록으로 돌아가기 <span aria-hidden="true">→</span></a></div>
+    </main>
+
+    <aside class="right-sidebar" aria-label="사용자 및 바로가기">
+      <div class="account-card"><strong id="account-name">로그인 정보</strong><span id="account-status">로그인 상태 확인 중</span><a href="./login.html" id="account-action" class="logout-button">로그인</a></div>
+      <a href="./reservation.html" class="reservation-card">공간예약 바로가기 <span aria-hidden="true">→</span></a>
+    </aside>
+  </div>
+
+  <footer class="site-footer">신한대학교 소프트웨어융합학과 <span>·</span> 작품 소개 페이지</footer>
+
+  <dialog class="image-dialog" id="image-dialog" aria-label="작품 이미지 크게 보기">
+    <button class="dialog-close" id="close-image" type="button" aria-label="닫기">×</button>
+    <img id="dialog-image" alt="선택한 작품 이미지 확대" />
+    <p id="dialog-caption"></p>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
